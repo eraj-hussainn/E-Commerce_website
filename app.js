@@ -530,8 +530,8 @@ function esc(text) {
 }
 
 // // If an image does not load, show a labelled placeholder instead
-var imgFallback =
-  "this.onerror=null;this.src='https://placehold.co/600x600/png?text='+encodeURIComponent(this.alt)";
+// var imgFallback =
+//   "this.onerror=null;this.src='https://placehold.co/600x600/png?text='+encodeURIComponent(this.alt)";
 
 function renderProducts(searchText) {
   var html = "";
@@ -550,7 +550,7 @@ function renderProducts(searchText) {
             <div class="col">
               <div class="card h-100 border-0 shadow-sm product-card">
                 <div class="bg-light p-3">
-                  <img src="${esc(p.src)}" class="card-img-top product-img" alt="${esc(p.name)}" loading="lazy" onerror="${imgFallback}">
+                  <img src="${esc(p.src)}" class="card-img-top product-img" alt="${esc(p.name)}" loading="lazy">
                 </div>
                 <div class="card-body">
                   <span class="badge text-bg-success text-capitalize mb-2">${esc(brand)}</span>
