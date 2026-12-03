@@ -247,7 +247,7 @@ var allProducts = {
           price: "9800",
           description:
             "Energy-saving pedestal fan with adjustable height and strong airflow.",
-          src: "https://loremflickr.com/600/600/fan?lock=24",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpXA14eKUuTcZw8cGNlf3_6LKgl9rlTBTh4NxXO1E-_w&s=10",
         },
       },
       haier: {
@@ -256,7 +256,7 @@ var allProducts = {
           price: "145000",
           description:
             "Energy-saving split air conditioner for quick, quiet cooling.",
-          src: "https://loremflickr.com/600/600/airconditioner?lock=115",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2xEogeg1-RWfxuOqvhvqvpA3L82qzfJlee2h-6m8A7g&s=10",
         },
       },
     },
@@ -267,7 +267,7 @@ var allProducts = {
           price: "52000",
           description:
             "Fully automatic washing machine with multiple wash programs.",
-          src: "https://loremflickr.com/600/600/washingmachine?lock=113",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoJD2jB8wWNMyEwIYAPuw7Q7k0l0xugPf9Nqlb95Qa9Q&s=10",
         },
       },
       philips: {
@@ -275,7 +275,7 @@ var allProducts = {
           name: "Philips Steam Iron",
           price: "5800",
           description: "Steam iron that removes wrinkles quickly and evenly.",
-          src: "https://loremflickr.com/600/600/iron?lock=114",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBooqn91IhJZRmVIdr_i9sVas1WNlEu8QR-S7_-KlBkg&s=10",
         },
       },
     },
@@ -288,7 +288,7 @@ var allProducts = {
           price: "6500",
           description:
             "Classic analog watch with a genuine-look leather strap.",
-          src: "https://loremflickr.com/600/600/wristwatch?lock=34",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKz_H2dqB_5HlnchQjd5_UiJ-dEAMFojR9ahy5X9s9xw&s=10",
         },
       },
       casio: {
@@ -297,7 +297,7 @@ var allProducts = {
           price: "4500",
           description:
             "Durable digital watch with date, alarm and stopwatch functions.",
-          src: "https://loremflickr.com/600/600/watch?lock=25",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgsHXOamyWjwuCWM2EfpVxq26B1aM-_Zjwjkz0MC6VEQ&s=10",
         },
       },
     },
@@ -308,7 +308,7 @@ var allProducts = {
           price: "3500",
           description:
             "Stylish handbag with roomy compartments for everyday use.",
-          src: "https://loremflickr.com/600/600/handbag?lock=33",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRpnH1IuWvOQVGY0TKHOPMGGMpWX7vsmEOxRa-keYong&s=10",
         },
       },
       generic: {
@@ -317,7 +317,7 @@ var allProducts = {
           price: "2500",
           description:
             "Water-resistant backpack with padded laptop compartment and multiple pockets.",
-          src: "https://loremflickr.com/600/600/backpack?lock=26",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5iMZllCuqDbe_QV8ceARDhWCKw6CGHfI49ddHGLk_Q&s=10",
         },
       },
     },
@@ -328,7 +328,7 @@ var allProducts = {
           price: "1800",
           description:
             "UV-protected polarized sunglasses with a lightweight frame.",
-          src: "https://loremflickr.com/600/600/sunglasses?lock=116",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy2uxbVftq0s-_AWtrX_aq_O6V1YZ4lJe40Ijan8z58A&s=10",
         },
       },
     },
@@ -338,7 +338,7 @@ var allProducts = {
           name: "Leather Wallet",
           price: "1500",
           description: "Slim leather wallet with card slots and a coin pocket.",
-          src: "https://loremflickr.com/600/600/wallet?lock=117",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsGhYBfEeMmurV6y1iL8nlCinlZDTjZFGterlz2cly7Q&s=10",
         },
       },
     },
@@ -349,7 +349,7 @@ var allProducts = {
           price: "1200",
           description:
             "Durable genuine-look leather belt for formal and casual wear.",
-          src: "https://loremflickr.com/600/600/belt?lock=118",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs8_WiEHDZlQ9D0BSXmpg337bMTdFKDcW4e0kQpgnYTQ&s=10",
         },
       },
     },
@@ -361,7 +361,7 @@ var allProducts = {
           name: "JBL Go 3 Bluetooth Speaker",
           price: "9500",
           description: "Portable waterproof speaker with bold sound.",
-          src: "https://loremflickr.com/600/600/speaker?lock=35",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9wtw6fmGLRCG81-P3G0xbNjIBDgpR1Psr9FGGQz9ooA&s=10",
         },
       },
       anker: {
@@ -370,7 +370,7 @@ var allProducts = {
           price: "8500",
           description:
             "Wireless earbuds with clear sound, deep bass and long battery life.",
-          src: "https://loremflickr.com/600/600/earbuds?lock=27",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmfYT3oRY5Cs8xmjmXWchEVZ_-URtYm9lw_li3gRgmEg&s=10",
         },
       },
     },
@@ -381,7 +381,7 @@ var allProducts = {
           price: "7500",
           description:
             "Fitness band with heart-rate tracking and long battery life.",
-          src: "https://loremflickr.com/600/600/smartwatch?lock=36",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8twNnsichy_innrZRPynqIiAVmo49vUR1tQiZBn47yA&s",
         },
       },
       xiaomi: {
@@ -390,7 +390,7 @@ var allProducts = {
           price: "6500",
           description:
             "High-capacity power bank with fast charging and dual USB output.",
-          src: "https://loremflickr.com/600/600/powerbank?lock=28",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_HsA6a83PZdjDigepp8PwvRrq-OupbwrQ4hclcIsL2Q&s=10",
         },
       },
     },
@@ -401,7 +401,7 @@ var allProducts = {
           price: "52000",
           description:
             "Smartphone with a large display, good camera and long battery life.",
-          src: "https://loremflickr.com/600/600/smartphone?lock=119",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQUUXrT3CQ_EgVJrhY2dscmMExNtIOfAP-YJEXnaZcHg&s=10",
         },
       },
     },
@@ -411,7 +411,7 @@ var allProducts = {
           name: "Logitech M171 Wireless Mouse",
           price: "2200",
           description: "Reliable wireless mouse with a tiny USB receiver.",
-          src: "https://loremflickr.com/600/600/computermouse?lock=120",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTeS8gNpKnZEdMOk3tWjnSebuJy8g18zMN_VQDMKk--w&s=10",
         },
       },
     },
@@ -422,7 +422,7 @@ var allProducts = {
           price: "7500",
           description:
             "Dual-band Wi-Fi router for fast and stable internet at home.",
-          src: "https://loremflickr.com/600/600/router?lock=121",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVcfpENKOk4WtwIhMDnVa8AsQf2LAk7dcfFLulNaiESg&s=10",
         },
       },
     },
@@ -432,7 +432,7 @@ var allProducts = {
           name: "20W Fast Charger",
           price: "2500",
           description: "Compact fast charger for phones and tablets.",
-          src: "https://loremflickr.com/600/600/charger?lock=122",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqytyeSOgv4jsYTQ9vpy4Kppnw2CJkeB5zNoHqcp7a-A&s=10",
         },
       },
     },
@@ -445,13 +445,13 @@ var allProducts = {
           price: "3500",
           description:
             "Comfortable stretch denim jeans with a modern slim fit.",
-          src: "https://loremflickr.com/600/600/jeans?lock=37",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8FnTjpgpubpx1vB_IkNd8sRVNbXWf1A0w7QtVNy2iQg&s",
         },
         "polo shirt": {
           name: "Cotton Polo Shirt",
           price: "1800",
           description: "Soft cotton polo shirt for everyday comfort.",
-          src: "https://loremflickr.com/600/600/poloshirt?lock=123",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8FnTjpgpubpx1vB_IkNd8sRVNbXWf1A0w7QtVNy2iQg&s",
         },
       },
       "j.": {
@@ -460,13 +460,13 @@ var allProducts = {
           price: "3200",
           description:
             "Comfortable cotton kurta, ideal for everyday and festive wear.",
-          src: "https://loremflickr.com/600/600/kurta?lock=29",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSINTH9CbqSsG-nIuDayTyl69_H5MdXTFgxMgJHri0BSA&s=10",
         },
         "shalwar kameez": {
           name: "Men's Shalwar Kameez",
           price: "4500",
           description: "Classic shalwar kameez stitched in breathable fabric.",
-          src: "https://loremflickr.com/600/600/shalwar?lock=124",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4Slg8mVS002qAgEYkIvFoW_tOQGkU2QNNSawb_OGdow&s=10",
         },
       },
     },
@@ -477,13 +477,13 @@ var allProducts = {
           price: "4200",
           description:
             "Elegant embroidered kurti, perfect for casual and festive wear.",
-          src: "https://loremflickr.com/600/600/kurti?lock=38",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ8p_8FwGScrLR0dNxNyhGcW2qQqBiNWdsH7FnwVhngw&s=10",
         },
         abaya: {
           name: "Women's Abaya",
           price: "6800",
           description: "Elegant abaya with a comfortable, modest cut.",
-          src: "https://loremflickr.com/600/600/abaya?lock=125",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdDVOhqpQ3SgPMn1xkm2islzZNxjm7-5A6bFjw9EVYfQ&s=10",
         },
       },
       khaadi: {
@@ -492,13 +492,13 @@ var allProducts = {
           price: "6500",
           description:
             "Breathable printed lawn suit with dupatta, perfect for summer.",
-          src: "https://loremflickr.com/600/600/dress?lock=30",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7YdVu6-_MyXHfZJp_S9N7CnjsKs8GD9mzZaFJvby_Dw&s=10",
         },
         scarf: {
           name: "Printed Scarf",
           price: "1200",
           description: "Soft printed scarf that goes well with any outfit.",
-          src: "https://loremflickr.com/600/600/scarf?lock=126",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY899uZLbrDTk2yYK94C3Cvl40p6GcEyQL8pke2NVnBQ&s",
         },
       },
     },
