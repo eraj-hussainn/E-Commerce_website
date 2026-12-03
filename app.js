@@ -46,7 +46,7 @@ var allProducts = {
           price: "450",
           description:
             "Light, non-greasy cream that keeps face, hands and body soft all day.",
-          src: "https://loremflickr.com/600/600/cream?lock=100",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG2_5rpxtEclHCLNLN4pWB2rorQhc8YgDaOFZIbfJ9Dw&s=10",
         },
       },
       garnier: {
@@ -55,7 +55,7 @@ var allProducts = {
           price: "560",
           description:
             "Deep-cleansing face wash with neem that helps fight pimples and oil.",
-          src: "https://loremflickr.com/600/600/facewash?lock=101",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzG9PH5G4J4mEII6FevRyW3k1xFYvWxw3GncP1GiGQHu5-Te3nbePu1BM&s=10",
         },
       },
       neutrogena: {
@@ -64,7 +64,7 @@ var allProducts = {
           price: "2400",
           description:
             "Lightweight, non-sticky sunscreen for daily protection from the sun.",
-          src: "https://loremflickr.com/600/600/sunscreen?lock=102",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1fhLjF0U0RLoYgoE52CgT7icGpELwR4Mlo1RFGOhtcQ&s=10",
         },
       },
     },
@@ -93,7 +93,7 @@ var allProducts = {
           price: "480",
           description:
             "Smooths and strengthens hair to reduce breakage and frizz.",
-          src: "https://loremflickr.com/600/600/conditioner?lock=103",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpGvKnJdDVgs5z4vTitK5zkcn0MdQRVwu0vjw0kjCzbuNV-j4hh-djDxiJ&s=10",
         },
       },
       dove: {
@@ -102,7 +102,7 @@ var allProducts = {
           price: "540",
           description:
             "Repairs damaged hair and leaves it soft, smooth and manageable.",
-          src: "https://loremflickr.com/600/600/shampoo?lock=104",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEntlLYB9dpbQjGDt8HHUn9xA9jLcsBFsFsNpIJm3pTA&s=10",
         },
       },
       parachute: {
@@ -110,7 +110,7 @@ var allProducts = {
           name: "Parachute Coconut Oil",
           price: "380",
           description: "Pure coconut oil that nourishes hair and scalp.",
-          src: "https://loremflickr.com/600/600/coconutoil?lock=105",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFsxC9OpF4LvYoCCmyZY-oPO7mR43pu7PqJ295KczLRA&s=10",
         },
       },
     },
@@ -130,7 +130,7 @@ var allProducts = {
           price: "850",
           description:
             "Gel-effect nail polish with a glossy finish and no UV lamp needed.",
-          src: "https://loremflickr.com/600/600/nailpolish?lock=106",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgxq3pKIWGykuIxNMcLOxSrzO5mzra7BCkCUnYSq_p1g&s=10",
         },
       },
     },
@@ -148,7 +148,7 @@ var allProducts = {
           price: "1450",
           description:
             "Fans out lashes for a full, defined look without clumping.",
-          src: "https://loremflickr.com/600/600/mascara?lock=21",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMrxjr3ZhR14eieB0X9stQW0VSvvp5xdwmmhVtAD4_w&s=10",
         },
       },
       "loreal paris": {
@@ -157,7 +157,7 @@ var allProducts = {
           price: "2800",
           description:
             "Natural-looking liquid foundation that blends with your skin tone.",
-          src: "https://loremflickr.com/600/600/foundation?lock=107",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9-0e-ZBl12RlLWw9neMGilu9XTEYo4YyA5Cl9A_0l_A&s=10",
         },
       },
       revlon: {
@@ -166,7 +166,7 @@ var allProducts = {
           price: "1600",
           description:
             "Creamy, rich-colour lipstick that keeps lips soft and shiny.",
-          src: "https://loremflickr.com/600/600/lipstick?lock=108",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjw9li35dIfgz6ANhz7i6Dmbkb6Rke_6Jb8su3HD8kEw&s=10",
         },
       },
       nyx: {
@@ -174,7 +174,7 @@ var allProducts = {
           name: "NYX Epic Ink Eyeliner",
           price: "1500",
           description: "Waterproof liquid eyeliner with a precise brush tip.",
-          src: "https://loremflickr.com/600/600/eyeliner?lock=109",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQULtn5Mql1LqhNemCTh_CnVcZfXqlCTz95SgoreAQ-HA&s=10",
         },
       },
     },
@@ -187,7 +187,7 @@ var allProducts = {
           price: "28999",
           description:
             "Cooks crispy food with little to no oil. Easy to clean with a large basket.",
-          src: "https://loremflickr.com/600/600/airfryer?lock=22",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOqoH9bEUIoqIp3ONVCOUf9lgj2RMzBuiQgSGZUr56mA&s=10",
         },
       },
       westpoint: {
@@ -196,13 +196,13 @@ var allProducts = {
           price: "3800",
           description:
             "Fast-boiling stainless steel kettle with auto shut-off.",
-          src: "https://loremflickr.com/600/600/kettle?lock=32",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYWtXwtkCQsPSKoBxN4yvZU4oPZYoH4ZaTY0kmbQ0SWQ&s=10",
         },
         blender: {
           name: "West Point Deluxe Blender",
           price: "5500",
           description: "Powerful blender for juices, shakes and sauces.",
-          src: "https://loremflickr.com/600/600/blender?lock=23",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBS0656qJQ5QxEk9eGp_KNRyBEnNkaakZx0kvj8JDWWA&s",
         },
       },
       dawlance: {
@@ -211,7 +211,7 @@ var allProducts = {
           price: "24500",
           description:
             "Easy-to-use microwave oven for reheating, cooking and defrosting.",
-          src: "https://loremflickr.com/600/600/microwave?lock=110",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-NxJ5_q8X_-KJqIZkrYCq_aUAxbGd9I-xPdusUDw_Rg&s=10",
         },
       },
       anex: {
@@ -219,7 +219,7 @@ var allProducts = {
           name: "Anex 2-Slice Toaster",
           price: "4200",
           description: "Compact toaster with adjustable browning control.",
-          src: "https://loremflickr.com/600/600/toaster?lock=111",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ_9NLQsxu1JYY2N_G7hC77YZxI-_5bmQ85fcA2Cfaeg&s=10",
         },
       },
       kenwood: {
@@ -227,7 +227,7 @@ var allProducts = {
           name: "Kenwood Hand Blender",
           price: "6500",
           description: "Powerful hand blender for soups, smoothies and sauces.",
-          src: "https://loremflickr.com/600/600/handblender?lock=112",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJY65iCig6J8S2liYgSGAgnTuc3rT25YTFwyzFy4Xs3Q&s=10",
         },
       },
     },
@@ -238,7 +238,7 @@ var allProducts = {
           price: "11500",
           description:
             "Quiet, energy-saving ceiling fan with strong airflow for the whole room.",
-          src: "https://loremflickr.com/600/600/ceilingfan?lock=31",
+          src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEqM1zU5hjvH40kq8MUMnqp6TJf03kp4CQrjeBYtcw1w&s=10",
         },
       },
       orient: {
