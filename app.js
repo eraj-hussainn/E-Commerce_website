@@ -1,0 +1,543 @@
+var allProducts = {
+  "beautyProducts": {
+    "skinCare": {
+      "loreal paris": {
+        "face wash": {
+          "name": "L'Oreal Paris Hydra Fresh Face Wash",
+          "price": "620",
+          "description": "Gentle daily cleanser that removes dirt and oil while keeping skin fresh and hydrated.",
+          "src": "https://cozmetica.pk/cdn/shop/files/L_OrealParisGlycolic-BrightGlowingDailyCleanserFoam100ml_f3ab84f2-0607-44b8-b013-75483632f9bc.webp?v=1793087996"
+        },
+        "night cream": {
+          "name": "L'Oreal Paris Revitalift Night Cream",
+          "price": "1850",
+          "description": "Anti-aging night cream that helps reduce the look of fine lines and dullness.",
+          "src": "https://static.sweetcare.com/img/prd/488/v-638200523856694562/loreal-paris-017127ol-1.webp"
+        }
+      },
+      "ponds": {
+        "face wash": {
+          "name": "Ponds Face wash",
+          "price": "509",
+          "description": "Skincare routines in Pakistan are increasingly focused on brightening, cleansing, and maintaining a healthy glow due to rising pollution, sun exposure.",
+          "src": "https://luxuronline.com/wp-content/uploads/2026/08/Ponds-face-wash-Naisorcinol-price-in-pakistan.webp"
+        },
+        "vanishing cream": {
+          "name": "Ponds Vanishing Cream",
+          "price": "290",
+          "description": "Light, non-greasy day cream that moisturizes and gives skin a smooth, matte finish.",
+          "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBcb_SEGbvihaIQv9m7S7xlMQXGOwh7T_rpSpeNf2WrzHu2If3T-1KqmI&s=10"
+        },
+        "lip balm": {
+          "name": "Ponds Lip Balm",
+          "price": "180",
+          "description": "Soft lip balm that keeps lips moisturized and prevents dryness and chapping.",
+          "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkEam1MsIiUeLP_WYJvxDYAXu5ZjYQkhMJHs9B8enN29bAqLR0rqHpsUA8&s=10"
+        }
+      },
+      "nivea": {
+        "cream": {
+          "name": "Nivea Soft Moisturizing Cream",
+          "price": "450",
+          "description": "Light, non-greasy cream that keeps face, hands and body soft all day.",
+          "src": "https://loremflickr.com/600/600/cream?lock=100"
+        }
+      },
+      "garnier": {
+        "face wash": {
+          "name": "Garnier Neem Face Wash",
+          "price": "560",
+          "description": "Deep-cleansing face wash with neem that helps fight pimples and oil.",
+          "src": "https://loremflickr.com/600/600/facewash?lock=101"
+        }
+      },
+      "neutrogena": {
+        "sunscreen": {
+          "name": "Neutrogena Ultra Sheer Sunscreen",
+          "price": "2400",
+          "description": "Lightweight, non-sticky sunscreen for daily protection from the sun.",
+          "src": "https://loremflickr.com/600/600/sunscreen?lock=102"
+        }
+      }
+    },
+    "hairCare": {
+      "sunsilk": {
+        "shampoo": {
+          "name": "Sunsilk Black Shine Shampoo",
+          "price": "450",
+          "description": "Nourishing shampoo that adds shine and strength to dull, damaged hair.",
+          "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI3iabIuoaW75jBIUiZ_DI1izrXUY35Uu4OmPXDMSPJg&s=10"
+        }
+      },
+      "head & shoulders": {
+        "shampoo": {
+          "name": "Head & Shoulders Anti-Dandruff Shampoo",
+          "price": "520",
+          "description": "Fights dandruff and itchy scalp while leaving hair clean and fresh.",
+          "src": "https://alfatah.pk/cdn/shop/files/AFP-000342757-1000.png?v=1690216330"
+        }
+      },
+      "pantene": {
+        "conditioner": {
+          "name": "Pantene Pro-V Conditioner",
+          "price": "480",
+          "description": "Smooths and strengthens hair to reduce breakage and frizz.",
+          "src": "https://loremflickr.com/600/600/conditioner?lock=103"
+        }
+      },
+      "dove": {
+        "shampoo": {
+          "name": "Dove Intense Repair Shampoo",
+          "price": "540",
+          "description": "Repairs damaged hair and leaves it soft, smooth and manageable.",
+          "src": "https://loremflickr.com/600/600/shampoo?lock=104"
+        }
+      },
+      "parachute": {
+        "coconut oil": {
+          "name": "Parachute Coconut Oil",
+          "price": "380",
+          "description": "Pure coconut oil that nourishes hair and scalp.",
+          "src": "https://loremflickr.com/600/600/coconutoil?lock=105"
+        }
+      }
+    },
+    "nailCare": {
+      "maybelline": {
+        "nail polish": {
+          "name": "Maybelline Color Show Nail Polish",
+          "price": "399",
+          "description": "Long-lasting, quick-dry nail polish with a high-gloss finish.",
+          "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCTMDydlMInhuzsA44L1LP0fsFrS5PNl8AzYn9cO0tgw&s=10"
+        }
+      },
+      "rimmel": {
+        "nail polish": {
+          "name": "Rimmel Super Gel Nail Polish",
+          "price": "850",
+          "description": "Gel-effect nail polish with a glossy finish and no UV lamp needed.",
+          "src": "https://loremflickr.com/600/600/nailpolish?lock=106"
+        }
+      }
+    },
+    "cosmetics": {
+      "maybelline": {
+        "lipstick": {
+          "name": "Maybelline Super Stay Matte Ink Lipstick",
+          "price": "1350",
+          "description": "Smudge-proof liquid lipstick with a long-wear matte finish.",
+          "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLQloKvt4fj32JnE3cB1As1phxXuPZ03XYE5QWwqKTVQ&s"
+        },
+        "mascara": {
+          "name": "Maybelline Lash Sensational Mascara",
+          "price": "1450",
+          "description": "Fans out lashes for a full, defined look without clumping.",
+          "src": "https://loremflickr.com/600/600/mascara?lock=21"
+        }
+      },
+      "loreal paris": {
+        "foundation": {
+          "name": "L'Oreal True Match Foundation",
+          "price": "2800",
+          "description": "Natural-looking liquid foundation that blends with your skin tone.",
+          "src": "https://loremflickr.com/600/600/foundation?lock=107"
+        }
+      },
+      "revlon": {
+        "lipstick": {
+          "name": "Revlon Super Lustrous Lipstick",
+          "price": "1600",
+          "description": "Creamy, rich-colour lipstick that keeps lips soft and shiny.",
+          "src": "https://loremflickr.com/600/600/lipstick?lock=108"
+        }
+      },
+      "nyx": {
+        "eyeliner": {
+          "name": "NYX Epic Ink Eyeliner",
+          "price": "1500",
+          "description": "Waterproof liquid eyeliner with a precise brush tip.",
+          "src": "https://loremflickr.com/600/600/eyeliner?lock=109"
+        }
+      }
+    }
+  },
+  "homeAppliance": {
+    "kitchen": {
+      "philips": {
+        "air fryer": {
+          "name": "Philips Air Fryer",
+          "price": "28999",
+          "description": "Cooks crispy food with little to no oil. Easy to clean with a large basket.",
+          "src": "https://loremflickr.com/600/600/airfryer?lock=22"
+        }
+      },
+      "westpoint": {
+        "kettle": {
+          "name": "West Point Electric Kettle",
+          "price": "3800",
+          "description": "Fast-boiling stainless steel kettle with auto shut-off.",
+          "src": "https://loremflickr.com/600/600/kettle?lock=32"
+        },
+        "blender": {
+          "name": "West Point Deluxe Blender",
+          "price": "5500",
+          "description": "Powerful blender for juices, shakes and sauces.",
+          "src": "https://loremflickr.com/600/600/blender?lock=23"
+        }
+      },
+      "dawlance": {
+        "microwave oven": {
+          "name": "Dawlance Microwave Oven",
+          "price": "24500",
+          "description": "Easy-to-use microwave oven for reheating, cooking and defrosting.",
+          "src": "https://loremflickr.com/600/600/microwave?lock=110"
+        }
+      },
+      "anex": {
+        "toaster": {
+          "name": "Anex 2-Slice Toaster",
+          "price": "4200",
+          "description": "Compact toaster with adjustable browning control.",
+          "src": "https://loremflickr.com/600/600/toaster?lock=111"
+        }
+      },
+      "kenwood": {
+        "hand blender": {
+          "name": "Kenwood Hand Blender",
+          "price": "6500",
+          "description": "Powerful hand blender for soups, smoothies and sauces.",
+          "src": "https://loremflickr.com/600/600/handblender?lock=112"
+        }
+      }
+    },
+    "cooling": {
+      "pel": {
+        "ceiling fan": {
+          "name": "PEL Ceiling Fan",
+          "price": "11500",
+          "description": "Quiet, energy-saving ceiling fan with strong airflow for the whole room.",
+          "src": "https://loremflickr.com/600/600/ceilingfan?lock=31"
+        }
+      },
+      "orient": {
+        "pedestal fan": {
+          "name": "Orient Pedestal Fan",
+          "price": "9800",
+          "description": "Energy-saving pedestal fan with adjustable height and strong airflow.",
+          "src": "https://loremflickr.com/600/600/fan?lock=24"
+        }
+      },
+      "haier": {
+        "split ac": {
+          "name": "Haier Split AC 1.5 Ton",
+          "price": "145000",
+          "description": "Energy-saving split air conditioner for quick, quiet cooling.",
+          "src": "https://loremflickr.com/600/600/airconditioner?lock=115"
+        }
+      }
+    },
+    "laundry": {
+      "haier": {
+        "washing machine": {
+          "name": "Haier Top Load Washing Machine",
+          "price": "52000",
+          "description": "Fully automatic washing machine with multiple wash programs.",
+          "src": "https://loremflickr.com/600/600/washingmachine?lock=113"
+        }
+      },
+      "philips": {
+        "steam iron": {
+          "name": "Philips Steam Iron",
+          "price": "5800",
+          "description": "Steam iron that removes wrinkles quickly and evenly.",
+          "src": "https://loremflickr.com/600/600/iron?lock=114"
+        }
+      }
+    }
+  },
+  "accessories": {
+    "watches": {
+      "style co": {
+        "analog watch": {
+          "name": "Analog Leather Strap Watch",
+          "price": "6500",
+          "description": "Classic analog watch with a genuine-look leather strap.",
+          "src": "https://loremflickr.com/600/600/wristwatch?lock=34"
+        }
+      },
+      "casio": {
+        "digital watch": {
+          "name": "Casio Digital Watch",
+          "price": "4500",
+          "description": "Durable digital watch with date, alarm and stopwatch functions.",
+          "src": "https://loremflickr.com/600/600/watch?lock=25"
+        }
+      }
+    },
+    "bags": {
+      "ladies bags": {
+        "handbag": {
+          "name": "Ladies Handbag",
+          "price": "3500",
+          "description": "Stylish handbag with roomy compartments for everyday use.",
+          "src": "https://loremflickr.com/600/600/handbag?lock=33"
+        }
+      },
+      "generic": {
+        "backpack": {
+          "name": "Laptop Backpack",
+          "price": "2500",
+          "description": "Water-resistant backpack with padded laptop compartment and multiple pockets.",
+          "src": "https://loremflickr.com/600/600/backpack?lock=26"
+        }
+      }
+    },
+    "eyewear": {
+      "sun style": {
+        "sunglasses": {
+          "name": "Polarized Sunglasses",
+          "price": "1800",
+          "description": "UV-protected polarized sunglasses with a lightweight frame.",
+          "src": "https://loremflickr.com/600/600/sunglasses?lock=116"
+        }
+      }
+    },
+    "wallets": {
+      "leather craft": {
+        "wallet": {
+          "name": "Leather Wallet",
+          "price": "1500",
+          "description": "Slim leather wallet with card slots and a coin pocket.",
+          "src": "https://loremflickr.com/600/600/wallet?lock=117"
+        }
+      }
+    },
+    "belts": {
+      "leather craft": {
+        "belt": {
+          "name": "Leather Belt",
+          "price": "1200",
+          "description": "Durable genuine-look leather belt for formal and casual wear.",
+          "src": "https://loremflickr.com/600/600/belt?lock=118"
+        }
+      }
+    }
+  },
+  "gadgets": {
+    "audio": {
+      "jbl": {
+        "speaker": {
+          "name": "JBL Go 3 Bluetooth Speaker",
+          "price": "9500",
+          "description": "Portable waterproof speaker with bold sound.",
+          "src": "https://loremflickr.com/600/600/speaker?lock=35"
+        }
+      },
+      "anker": {
+        "earbuds": {
+          "name": "Anker Soundcore Earbuds",
+          "price": "8500",
+          "description": "Wireless earbuds with clear sound, deep bass and long battery life.",
+          "src": "https://loremflickr.com/600/600/earbuds?lock=27"
+        }
+      }
+    },
+    "power banks": {
+      "mi band": {
+        "smart band": {
+          "name": "Mi Smart Band",
+          "price": "7500",
+          "description": "Fitness band with heart-rate tracking and long battery life.",
+          "src": "https://loremflickr.com/600/600/smartwatch?lock=36"
+        }
+      },
+      "xiaomi": {
+        "power bank": {
+          "name": "Xiaomi 20000mAh Power Bank",
+          "price": "6500",
+          "description": "High-capacity power bank with fast charging and dual USB output.",
+          "src": "https://loremflickr.com/600/600/powerbank?lock=28"
+        }
+      }
+    },
+    "phones": {
+      "samsung": {
+        "smartphone": {
+          "name": "Samsung Galaxy A15",
+          "price": "52000",
+          "description": "Smartphone with a large display, good camera and long battery life.",
+          "src": "https://loremflickr.com/600/600/smartphone?lock=119"
+        }
+      }
+    },
+    "computer accessories": {
+      "logitech": {
+        "wireless mouse": {
+          "name": "Logitech M171 Wireless Mouse",
+          "price": "2200",
+          "description": "Reliable wireless mouse with a tiny USB receiver.",
+          "src": "https://loremflickr.com/600/600/computermouse?lock=120"
+        }
+      }
+    },
+    "networking": {
+      "tp-link": {
+        "wifi router": {
+          "name": "TP-Link Wi-Fi Router",
+          "price": "7500",
+          "description": "Dual-band Wi-Fi router for fast and stable internet at home.",
+          "src": "https://loremflickr.com/600/600/router?lock=121"
+        }
+      }
+    },
+    "charging": {
+      "fast charge": {
+        "charger": {
+          "name": "20W Fast Charger",
+          "price": "2500",
+          "description": "Compact fast charger for phones and tablets.",
+          "src": "https://loremflickr.com/600/600/charger?lock=122"
+        }
+      }
+    }
+  },
+  "clothing": {
+    "men": {
+      "outfitters": {
+        "jeans": {
+          "name": "Slim Fit Denim Jeans",
+          "price": "3500",
+          "description": "Comfortable stretch denim jeans with a modern slim fit.",
+          "src": "https://loremflickr.com/600/600/jeans?lock=37"
+        },
+        "polo shirt": {
+          "name": "Cotton Polo Shirt",
+          "price": "1800",
+          "description": "Soft cotton polo shirt for everyday comfort.",
+          "src": "https://loremflickr.com/600/600/poloshirt?lock=123"
+        }
+      },
+      "j.": {
+        "kurta": {
+          "name": "Men's Cotton Kurta",
+          "price": "3200",
+          "description": "Comfortable cotton kurta, ideal for everyday and festive wear.",
+          "src": "https://loremflickr.com/600/600/kurta?lock=29"
+        },
+        "shalwar kameez": {
+          "name": "Men's Shalwar Kameez",
+          "price": "4500",
+          "description": "Classic shalwar kameez stitched in breathable fabric.",
+          "src": "https://loremflickr.com/600/600/shalwar?lock=124"
+        }
+      }
+    },
+    "women": {
+      "sapphire": {
+        "kurti": {
+          "name": "Embroidered Kurti",
+          "price": "4200",
+          "description": "Elegant embroidered kurti, perfect for casual and festive wear.",
+          "src": "https://loremflickr.com/600/600/kurti?lock=38"
+        },
+        "abaya": {
+          "name": "Women's Abaya",
+          "price": "6800",
+          "description": "Elegant abaya with a comfortable, modest cut.",
+          "src": "https://loremflickr.com/600/600/abaya?lock=125"
+        }
+      },
+      "khaadi": {
+        "lawn suit": {
+          "name": "Printed Lawn 3-Piece Suit",
+          "price": "6500",
+          "description": "Breathable printed lawn suit with dupatta, perfect for summer.",
+          "src": "https://loremflickr.com/600/600/dress?lock=30"
+        },
+        "scarf": {
+          "name": "Printed Scarf",
+          "price": "1200",
+          "description": "Soft printed scarf that goes well with any outfit.",
+          "src": "https://loremflickr.com/600/600/scarf?lock=126"
+        }
+      }
+    }
+  }
+};
+
+/* ---------- Display ---------- */
+var categoryLabels = {
+  beautyProducts: "Beauty Products",
+  homeAppliance: "Home Appliances",
+  accessories: "Accessories",
+  gadgets: "Gadgets",
+  clothing: "Clothing",
+};
+
+var productContainer = document.getElementById("productContainer");
+var searchInput = document.getElementById("searchInput");
+
+function esc(text) {
+  return String(text).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+
+// If an image does not load, show a labelled placeholder instead
+var imgFallback = "this.onerror=null;this.src='https://placehold.co/600x600/png?text='+encodeURIComponent(this.alt)";
+
+function renderProducts(searchText) {
+  var html = "";
+
+  for (let category in allProducts) {
+    let cards = "";
+
+    for (let subCategory in allProducts[category]) {
+      for (let brand in allProducts[category][subCategory]) {
+        for (let item in allProducts[category][subCategory][brand]) {
+          let p = allProducts[category][subCategory][brand][item];
+          let text = (p.name + " " + brand + " " + subCategory).toLowerCase();
+          if (text.indexOf(searchText) === -1) continue;
+
+          cards += `
+            <div class="col">
+              <div class="card h-100 border-0 shadow-sm product-card">
+                <div class="bg-light p-3">
+                  <img src="${esc(p.src)}" class="card-img-top product-img" alt="${esc(p.name)}" loading="lazy" onerror="${imgFallback}">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-success text-capitalize mb-2">${esc(brand)}</span>
+                  <h5 class="card-title h6">${esc(p.name)}</h5>
+                  <p class="card-text text-muted small card-text-clamp">${esc(p.description)}</p>
+                </div>
+                <div class="card-footer bg-white border-0 pb-3">
+                  <span class="fs-5 fw-bold text-success">Rs. ${Number(p.price).toLocaleString("en-PK")}</span>
+                </div>
+              </div>
+            </div>`;
+        }
+      }
+    }
+
+    if (cards) {
+      html += `
+        <section id="${category}" class="mb-5">
+          <h2 class="h3 fw-bold mb-4 border-start border-4 border-success ps-3">${categoryLabels[category] || category}</h2>
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">${cards}</div>
+        </section>`;
+    }
+  }
+
+  productContainer.innerHTML = html || '<div class="alert alert-warning text-center">No products found.</div>';
+}
+
+// Search
+searchInput.addEventListener("input", function () {
+  renderProducts(searchInput.value.trim().toLowerCase());
+});
+document.getElementById("searchForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  renderProducts(searchInput.value.trim().toLowerCase());
+});
+
+renderProducts("");
